@@ -1,0 +1,14 @@
+<Project>
+	<Target Name="CheckGameDirectory" BeforeTargets="ResolveAssemblyReferences" Condition="'$(ReferenceGame)' == 'true' And !Exists('$(ManagedDir)/Assembly-CSharp.dll')">
+		<Error Condition="'$(SevenDaysDir)' == ''" Text="SEVEN_DAYS_DIR is not set. Put SEVEN_DAYS_DIR=&lt;your 7 Days to Die folder&gt; in a .env file next to Directory.Build.props (see .env.example), or set it as an environment variable." />
+		<Error Condition="'$(SevenDaysDir)' != ''" Text="Cannot find the game's assemblies in '$(ManagedDir)'. SEVEN_DAYS_DIR is '$(SevenDaysDir)'; it must be the folder that contains 7DaysToDie_Data." />
+	</Target>
+
+	<ItemGroup Condition="'$(ReferenceGame)' == 'true'">
+		<Reference Include="Assembly-CSharp"><HintPath>$(ManagedDir)/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+		<Reference Include="LogLibrary"><HintPath>$(ManagedDir)/LogLibrary.dll</HintPath><Private>false</Private></Reference>
+		<Reference Include="LiteNetLib"><HintPath>$(ManagedDir)/LiteNetLib.dll</HintPath><Private>false</Private></Reference>
+		<Reference Include="UnityEngine.CoreModule"><HintPath>$(ManagedDir)/UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+		<Reference Include="0Harmony"><HintPath>$(SevenDaysDir)/Mods/0_TFP_Harmony/0Harmony.dll</HintPath><Private>false</Private></Reference>
+	</ItemGroup>
+</Project>

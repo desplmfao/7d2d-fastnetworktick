@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<RootNamespace>FastNetworkTick</RootNamespace>
+		<AssemblyName>FastNetworkTick</AssemblyName>
+		<ReferenceGame>true</ReferenceGame>
+	</PropertyGroup>
+	<ItemGroup>
+		<None Include="ModInfo.xml" CopyToOutputDirectory="PreserveNewest" />
+		<None Include="Config/Localization.csv" CopyToOutputDirectory="PreserveNewest" />
+		<None Include="fastnetworktick.xml" CopyToOutputDirectory="PreserveNewest" />
+	</ItemGroup>
+</Project>

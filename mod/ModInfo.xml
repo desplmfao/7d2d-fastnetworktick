@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+	<Name value="FastNetworkTick" />
+	<DisplayName value="Fast Network Tick" />
+	<Description value="A 7 Days to Die mod that cuts the world download time, from minutes to seconds." />
+	<Author value="" />
+	<Version value="0.1.0" />
+	<Website value="" />
+</xml>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<fastnetworktick>
+
+	<!--
+		how often the server's network loop runs, in milliseconds. vanilla 7 days to die uses 15.
+	-->
+	<networkTick intervalMs="2" />
+
+	<!--
+		maxMBps:  the most world data one joining player is sent per second, in megabytes. 0 means no limit.
+		channels: how many parallel lanes the world is sent over to players that have the mod, from 1 to 63.
+	-->
+	<worldTransfer maxMBps="25" channels="63" />
+
+	<!--
+		totalMBps:                all world transfers together may use per second, in megabytes.
+		maxSimultaneousTransfers: how many transfers may run at once.
+	-->
+	<serverLimits totalMBps="100" maxSimultaneousTransfers="16" />
+
+	<!--
+		a rate limiter
+
+		maxTransfersPerPlayer: transfers one verified player may start within perMinutes. 0 means no limit.
+		stallSeconds:          a transfer that makes no progress for this long is dropped.
+	-->
+	<rateLimiter maxTransfersPerPlayer="3" perMinutes="10" stallSeconds="30" />
+
+	<!-- -->
+	<localNetwork exemptFromLimits="true" />
+
+</fastnetworktick>

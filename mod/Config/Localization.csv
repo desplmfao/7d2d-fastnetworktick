@@ -1,0 +1,8 @@
+Key,File,Type,UsedInMainMenu,NoTranslate,english
+fastNetworkTickDownloadFailed,,,,,"Download failed: {0}"
+fastNetworkTickFallingBack,,,,,"Falling back to traditional transport"
+fastNetworkTickReasonChecksum,,,,,"checksum mismatch"
+fastNetworkTickReasonWrongSize,,,,,"wrong size"
+fastNetworkTickReasonTooMuchData,,,,,"too much data"
+fastNetworkTickReasonChunkMissing,,,,,"a chunk is missing"
+fastNetworkTickReasonError,,,,,"an error while receiving"

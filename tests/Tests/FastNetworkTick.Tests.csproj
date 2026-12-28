@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<AssemblyName>fastnetworktick-tests</AssemblyName>
+		<HarmonyDir>$(SevenDaysDir)/Mods/0_TFP_Harmony</HarmonyDir>
+	</PropertyGroup>
+	<ItemGroup>
+		<Compile Include="../../mod/src/SafePatcher.cs" Link="shared/SafePatcher.cs" />
+		<Compile Include="../../mod/src/shared/*.cs" Link="shared/%(Filename)%(Extension)" />
+		<Reference Include="0Harmony">
+			<HintPath>$(HarmonyDir)/0Harmony.dll</HintPath>
+		</Reference>
+		<None Include="$(HarmonyDir)/*.dll" Exclude="$(HarmonyDir)/0Harmony.dll" CopyToOutputDirectory="PreserveNewest" />
+	</ItemGroup>
+</Project>
